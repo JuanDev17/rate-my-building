@@ -1,3 +1,3 @@
-import { Routes } from '@angular/router';
+import { routes as appRoutes } from './routes/routes';
 
-export const routes: Routes = [];
+export const routes = appRoutes;

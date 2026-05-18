@@ -1,0 +1,24 @@
+<div class="card-container">
+    <mat-card class="dashboard-card" [class]="variant">
+  <div class="card-top">
+    <div class="card-text">
+      <h3>{{ title }}</h3>
+      @if (description) {
+        <p>{{ description }}</p>
+      }
+    </div>
+
+    @if (icon) {
+      <div class="card-icon">
+        <mat-icon>{{ icon }}</mat-icon>
+      </div>
+    }
+  </div>
+
+  <mat-card-actions (click)="navigateToDetails()">
+    <span class="card-link">Explore</span>
+    <mat-icon>arrow_forward</mat-icon>
+  </mat-card-actions>
+</mat-card>
+</div>
+

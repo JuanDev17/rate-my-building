@@ -1,0 +1,37 @@
+<div class="main-page">
+    <div class="page-header">Welcome, User!</div>
+
+<div class="card-container">
+  <app-card
+    title="Dashboard"
+    description="Your reviews, activity, and personalized insights"
+    icon="insights"
+    variant="dashboard"
+    [navigateTo]="navigateToMap.dashboard">
+  </app-card>
+
+  <app-card
+    title="Buildings"
+    description="Search buildings, view ratings, and read tenant reviews"
+    icon="apartment"
+    variant="buildings"
+    [navigateTo]="navigateToMap.buildings">
+  </app-card>
+
+  <app-card
+    title="Complaints"
+    description="Report issues and see complaints across buildings"
+    icon="report_problem"
+    variant="complaints"
+    [navigateTo]="navigateToMap.complaints">
+  </app-card>
+
+  <app-card
+    title="Resources"
+    description="Find housing help, tenant rights, and useful information"
+    icon="phone_in_talk"
+    variant="resources"
+    [navigateTo]="navigateToMap.resources">
+  </app-card>
+</div>
+</div>

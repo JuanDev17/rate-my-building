@@ -1,0 +1,36 @@
+<mat-drawer-container class="drawer-container">
+  <mat-drawer #drawer opened mode="side" class="side-panel" [class.expanded]="isExpanded">
+    
+    <div class="nav-header">
+      @if (isExpanded) {
+        <p class="logo-text">Rate My Building</p>
+      }
+
+      <button mat-icon-button (click)="isExpanded = !isExpanded">
+        <mat-icon>
+          {{ isExpanded ? 'chevron_left' : 'chevron_right' }}
+        </mat-icon>
+      </button>
+    </div>
+
+    <nav class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+        <mat-icon>home</mat-icon>
+        @if (isExpanded) {
+          <span>Home</span>
+        }
+      </a>
+
+      <a routerLink="/dashboard" routerLinkActive="active">
+        <mat-icon>dashboard</mat-icon>
+        @if (isExpanded) {
+          <span>Dashboard</span>
+        }
+      </a>
+    </nav>
+  </mat-drawer>
+
+  <mat-drawer-content>
+    <p>Main content here</p>
+  </mat-drawer-content>
+</mat-drawer-container>

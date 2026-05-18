@@ -1,0 +1,44 @@
+<div class="maps-layout">
+  <aside class="left-panel">
+    <div class="search-section">
+      <input
+        #searchBox
+        type="text"
+        placeholder="Search for an address"
+        [formControl]="searchForm.controls.address" />
+    </div>     
+
+    @if (selectedBuilding) { 
+      <div class="details-section">
+       <h2>{{ selectedBuilding.name }}</h2>
+      <p>{{ selectedBuilding.address }}</p>
+    </div>
+
+    <!-- open modal for these options -->
+    <div class="action-section">
+      <button matButton="outlined" (click)="followBuilding()">{{ follow() ? 'Unfollow' : 'Follow' }}</button>
+
+      <button matButton="outlined" (click)="openReviewModal()">Leave Review</button> 
+
+      <button matButton="outlined" >View Details</button>
+    </div>
+
+  } @else {
+      <div class="empty-state">
+        <h3>No building selected</h3>
+        <p>Search for an address to view building details here.</p>
+      </div>
+  }
+
+  </aside>
+
+  <section class="right-panel">
+    <google-map
+      height="100%"
+      width="100%"
+      [center]="center"
+      [zoom]="zoom">
+      <map-marker [position]="markerPosition"></map-marker>
+    </google-map>
+  </section>
+</div>

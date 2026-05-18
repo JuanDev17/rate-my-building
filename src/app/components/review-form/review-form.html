@@ -1,0 +1,88 @@
+<div class="review-form-container">
+  <h4>Leave a Review</h4>
+
+  <form [formGroup]="form" (ngSubmit)="onSubmit()">
+    <div>
+
+      <div class="house-type-field">
+    <label>Type </label>
+  <mat-radio-group formControlName="houseType">
+  <mat-radio-button value="house">House</mat-radio-button>
+  <mat-radio-button value="apartment">Apartment</mat-radio-button>
+
+</mat-radio-group>
+
+      </div>
+
+<div class="name-email-fields">
+  <mat-form-field appearance="outline" >
+  <mat-label>Name</mat-label>
+
+  <input matInput formControlName="name" placeholder="Enter your name" />
+
+  @if (form.get('name')?.hasError('required') && form.get('name')?.touched) {
+    <mat-error>Name is required</mat-error>
+  }
+</mat-form-field>
+
+ <mat-form-field appearance="outline">
+  <mat-label>Email</mat-label>
+
+  <input matInput formControlName="email" placeholder="Enter your email" />
+
+  @if (form.get('email')?.hasError('email') && form.get('email')?.touched) {
+    <mat-error>Please enter a valid email address</mat-error>
+  }
+</mat-form-field>
+</div>
+
+
+
+  <mat-form-field appearance="outline" class="comment-field">
+  <mat-label>Review</mat-label>
+
+  <textarea
+    matInput
+    formControlName="comment"
+    placeholder="Write your review here">
+  </textarea>
+</mat-form-field>
+
+<div class="rating-section">
+  <label>Rating</label>
+
+  <div class="stars">
+    @for (star of stars; track star) {
+      <button
+        type="button"
+        class="star-btn"
+        [class.filled]="star <= (hoverRating || form.get('rating')?.value || 0)"
+        (mouseenter)="hoverRating = star"
+        (mouseleave)="hoverRating = 0"
+        (click)="setRating(star)"
+      >
+        ★
+      </button>
+    }
+  </div>
+
+  
+
+</div>
+</div>
+
+<!-- submit button -->
+ <div class="button-group">
+  <button matButton="elevated" type="submit">Cancel</button>
+  <button matButton="elevated" type="submit">Submit Review</button>
+  <button matButton="elevated" type="submit">Save as Draft</button>
+  
+ </div>
+
+
+
+</form>
+
+
+
+</div>

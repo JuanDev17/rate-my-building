@@ -1,0 +1,14 @@
+:host {
+
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 👈 THIS is where it belongs */
+  gap: 16px;
+  padding: 16px;
+}
+
+.page-header {
+  padding: 5px 16px;
+}

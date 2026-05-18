@@ -1,0 +1,168 @@
+:host {
+  display: block;
+ 
+}
+
+.dashboard-card {
+  height: 260px;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #e7ebf3;
+  background: linear-gradient(180deg, #ffffff 0%, #f9fbff 100%);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.12);
+  border-color: #d9e2f0;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.card-text h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #172033;
+}
+
+.card-text p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #5f6b7a;
+}
+
+.card-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #eef4ff;
+  color: #2563eb;
+}
+
+mat-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.card-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #2563eb;
+}
+
+mat-card-actions mat-icon {
+  color: #2563eb;
+  transition: transform 0.25s ease;
+}
+
+.dashboard-card:hover mat-card-actions mat-icon {
+  transform: translateX(4px);
+}
+
+/* dashboard */
+.dashboard .card-icon {
+  background: #eef4ff;
+  color: #2563eb;
+}
+
+.dashboard:hover .card-icon mat-icon {
+  animation: pulse 0.5s ease;
+}
+
+/* buildings */
+.buildings .card-icon {
+  background: #eefbf3;
+  color: #16a34a;
+}
+
+.buildings:hover .card-icon mat-icon {
+  animation: floatUp 0.5s ease;
+}
+
+/* complaints */
+.complaints .card-icon {
+  background: #fff4e8;
+  color: #ea580c;
+}
+
+.complaints:hover .card-icon mat-icon {
+  animation: shake 0.45s ease-in-out;
+}
+
+/* resources */
+.resources .card-icon {
+  background: #f3f0ff;
+  color: #7c3aed;
+}
+
+.resources:hover .card-icon mat-icon {
+  animation: ring 0.55s ease-in-out;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-2px); }
+  50% { transform: translateX(2px); }
+  75% { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes ring {
+  0% { transform: rotate(0deg); }
+  20% { transform: rotate(12deg); }
+  40% { transform: rotate(-10deg); }
+  60% { transform: rotate(8deg); }
+  80% { transform: rotate(-6deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.dashboard {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8fd 100%);
+}
+
+.buildings {
+  background: linear-gradient(180deg, #ffffff 0%, #f4faf6 100%);
+}
+
+.complaints {
+  background: linear-gradient(180deg, #ffffff 0%, #fff6f1 100%);
+}
+
+.resources {
+  background: linear-gradient(180deg, #ffffff 0%, #f6f4ff 100%);
+}

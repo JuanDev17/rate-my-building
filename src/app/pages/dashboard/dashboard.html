@@ -1,0 +1,167 @@
+<div class="dashboard-overview">
+  <h3 class="section-title">{{ currentDate | date:'fullDate' }}</h3>
+
+  <div class="overview-content">
+    <mat-card class="profile-card">
+      <div class="profile-header">
+        <div class="profile-avatar">
+          <mat-icon>person</mat-icon>
+        </div>
+
+        <div class="profile-info">
+          <h3>John Doe</h3>
+          <p class="profile-role">Building Manager</p>
+
+          <div class="profile-rating">
+            <mat-icon>star</mat-icon>
+            <span>4.5 Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-body">
+        <p>
+          Helping residents stay informed, engaged, and connected within the
+          community.
+        </p>
+      </div>
+
+      <div class="profile-tags">
+        <span>Active Member</span>
+        <span>Community Leader</span>
+      </div>
+    </mat-card>
+
+    <div class="stats-grid">
+      <mat-card class="stat-card">
+        <div class="stat-top">
+          <div class="stat-icon rating-icon">
+            <mat-icon>grade</mat-icon>
+          </div>
+          <span class="stat-label">Rating</span>
+        </div>
+        <div class="stat-value">4.5</div>
+      </mat-card>
+
+      <mat-card class="stat-card">
+        <div class="stat-top">
+          <div class="stat-icon involvement-icon">
+            <mat-icon>groups</mat-icon>
+          </div>
+          <span class="stat-label">Community</span>
+        </div>
+        <div class="stat-value">12 Events</div>
+      </mat-card>
+
+      <mat-card class="stat-card">
+        <div class="stat-top">
+          <div class="stat-icon active-icon">
+            <mat-icon>bolt</mat-icon>
+          </div>
+          <span class="stat-label">Status</span>
+        </div>
+        <div class="stat-value">Active</div>
+      </mat-card>
+
+      <mat-card class="stat-card">
+        <div class="stat-top">
+          <div class="stat-icon member-icon">
+            <mat-icon>calendar_month</mat-icon>
+          </div>
+          <span class="stat-label">Member Since</span>
+        </div>
+        <div class="stat-value">2022</div>
+      </mat-card>
+
+      <mat-card class="stat-card">
+        <div class="stat-top">
+          <div class="stat-icon review-icon">
+            <mat-icon>rate_review</mat-icon>
+          </div>
+          <span class="stat-label">Reviews</span>
+        </div>
+        <div class="stat-value">38</div>
+      </mat-card>
+
+      <mat-card class="stat-card">
+        <div class="stat-top">
+          <div class="stat-icon helpful-icon">
+            <mat-icon>thumb_up</mat-icon>
+          </div>
+          <span class="stat-label">Helpful Votes</span>
+        </div>
+        <div class="stat-value">124</div>
+      </mat-card>
+    </div>
+  </div>
+
+  <div class="dashboard-bottom">
+  <h3 class="section-title">Overview</h3>
+
+  <div class="bottom-grid">
+
+    <!-- LEFT: Activity Feed -->
+    <mat-card class="activity-card">
+      <h4 class="card-title">Recent Activity</h4>
+
+      <div class="activity-item">
+        <mat-icon class="activity-icon">rate_review</mat-icon>
+        <div>
+          <p>You reviewed <strong>123 Main St</strong></p>
+          <span class="activity-time">2 hours ago</span>
+        </div>
+      </div>
+
+      <div class="activity-item">
+        <mat-icon class="activity-icon">thumb_up</mat-icon>
+        <div>
+          <p>Your review received <strong>5 helpful votes</strong></p>
+          <span class="activity-time">Yesterday</span>
+        </div>
+      </div>
+
+      <div class="activity-item">
+        <mat-icon class="activity-icon">report_problem</mat-icon>
+        <div>
+          <p>New complaint submitted in <strong>Park Ave Tower</strong></p>
+          <span class="activity-time">2 days ago</span>
+        </div>
+      </div>
+    </mat-card>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right-column">
+
+      <!-- Quick Actions -->
+      <mat-card class="actions-card">
+        <h4 class="card-title">Quick Actions</h4>
+
+        <button mat-raised-button color="primary">Add Review</button>
+        <button mat-stroked-button>Search Buildings</button>
+        <button mat-stroked-button color="warn">Report Issue</button>
+      </mat-card>
+
+      <!-- Insights -->
+      <mat-card class="insights-card">
+        <h4 class="card-title">Insights</h4>
+
+        <div class="insight-row">
+          <span>Reviews This Month</span>
+          <strong>8</strong>
+        </div>
+
+        <div class="insight-row">
+          <span>Avg Rating Trend</span>
+          <strong class="positive">↑ Improving</strong>
+        </div>
+
+        <div class="insight-row">
+          <span>Most Active Day</span>
+          <strong>Saturday</strong>
+        </div>
+      </mat-card>
+
+    </div>
+  </div>
+</div>
+</div>
